@@ -1,0 +1,4 @@
+- insert:
+    - id: "@dsh-local/view-992dec7a-91b7-401e-b9d2-f52ea512a9e6:workbench"
+      name: "@dsh-local/view-992dec7a-91b7-401e-b9d2-f52ea512a9e6"
+      config: {}

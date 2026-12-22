@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Seedbank · 临渊</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/image?path=me/linyuan/assets/avatar-night.png">
+  <script defer src="/markdown.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar wrap">
+      <a href="#home" class="brand" aria-label="Seedbank 工作台">
+        <svg width="35" height="32" viewBox="0 0 38 32" fill="none" aria-hidden="true">
+          <path d="M2 11 19 18 36 11 28 25H10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="m10 14 9-11 9 11m-18 11 9-7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>Seedbank
+      </a>
+      <nav aria-label="主导航">
+        <a href="#home">工作台</a><a href="#create">创作</a><a href="#assets">资产</a><a href="#library">资料库</a>
+      </nav>
+      <button id="open-search" aria-label="搜索 Seedbank" aria-keyshortcuts="Control+k Meta+k">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <span>搜索</span><kbd>Ctrl K</kbd>
+      </button>
+      <a class="profile" href="#/me/README.md" aria-label="关于临渊"><img alt="暗夜微光" src="/image?path=me/linyuan/assets/avatar-night.png"><span>临渊</span></a>
+    </div>
+  </header>
+  <main class="wrap" id="view">正在读取 Seedbank…</main>
+  <dialog aria-label="全文搜索">
+    <div class="query"><input type="search" aria-label="搜索标题和正文" placeholder="搜索标题和正文" autocomplete="off"><button id="close-search" aria-label="关闭搜索">关闭</button></div>
+    <div id="matches" aria-live="polite"></div>
+  </dialog>
+</body>
+</html>

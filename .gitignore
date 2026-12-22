@@ -1,0 +1,18 @@
+# 本地随记、未脱敏的材料、会话导出
+/private/
+**/*.private.md
+
+# 本地配置和凭据
+.env
+.env.*
+*.pem
+*.key
+.obsidian/workspace*.json
+.vscode/
+.idea/
+/node_modules/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

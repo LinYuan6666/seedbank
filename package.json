@@ -1,0 +1,11 @@
+{
+  "name": "seedbank-workbench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node workbench/server.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "14.3.0"
+  }
+}
